@@ -4,6 +4,8 @@ YouTube transcript tools and a document loader for [LangChain](https://www.langc
 
 The API fetches transcripts on its own servers, so it works from cloud servers and serverless functions without proxies, and without `RequestBlocked` / `IpBlocked` errors.
 
+JavaScript / TypeScript version: [`@tubeagentkit/langchain-getyoutubetranscript`](https://www.npmjs.com/package/@tubeagentkit/langchain-getyoutubetranscript) (same tools and loader for LangChain.js).
+
 ## Install
 
 ```bash
