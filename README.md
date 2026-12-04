@@ -12,7 +12,7 @@ JavaScript / TypeScript version: [`@tubeagentkit/langchain-getyoutubetranscript`
 pip install langchain-getyoutubetranscript
 ```
 
-Get an API key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard) (free tier included) and set it:
+Get an API key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard) (see [pricing](https://getyoutubetranscript.com/pricing) for plans and credits) and set it:
 
 ```bash
 export GETYOUTUBETRANSCRIPT_API_KEY=sk_live_...
