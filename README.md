@@ -49,7 +49,7 @@ from langchain.agents import create_agent
 from langchain_getyoutubetranscript import GetYouTubeTranscriptSearchTool, GetYouTubeTranscriptTool
 
 agent = create_agent(
-    model="anthropic:claude-sonnet-4-5",
+    model="anthropic:claude-sonnet-5-5",
     tools=[GetYouTubeTranscriptSearchTool(), GetYouTubeTranscriptTool()],
 )
 agent.invoke(
