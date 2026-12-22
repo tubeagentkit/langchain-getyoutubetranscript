@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-getyoutubetranscript"
-version = "0.1.0"
+version = "0.1.1"
 description = "YouTube transcript tools and document loader for LangChain: get YouTube video transcripts with timestamps and search YouTube from agents and RAG pipelines, via the GetYouTubeTranscript API."
 readme = "README.md"
 requires-python = ">=3.10"
