@@ -6,6 +6,8 @@ The API fetches transcripts on its own servers, so it works from cloud servers a
 
 JavaScript / TypeScript version: [`@tubeagentkit/langchain-getyoutubetranscript`](https://www.npmjs.com/package/@tubeagentkit/langchain-getyoutubetranscript) (same tools and loader for LangChain.js).
 
+Setup guide with examples: [YouTube transcripts in LangChain](https://getyoutubetranscript.com/integrations/langchain). Package: [PyPI](https://pypi.org/project/langchain-getyoutubetranscript/).
+
 ## Install
 
 ```bash
