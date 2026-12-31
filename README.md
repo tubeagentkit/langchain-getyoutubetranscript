@@ -75,6 +75,8 @@ print(docs[0].metadata)
 #  'title': 'Me at the zoo', 'author_name': 'jawed', 'language_code': 'en', 'word_count': 39}
 ```
 
+On a video in another language, pass the language that is spoken (for example `language="ko"`). Without it you get English when the video has English captions, and those can come from YouTube's automatic English dub instead of the original words.
+
 One `Document` per video. With `timestamps=True`, `page_content` is `[m:ss]` lines and `metadata["segments"]` holds `{start, duration, text}` per caption line (seconds).
 
 ## Pricing
